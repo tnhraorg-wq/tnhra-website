@@ -2,6 +2,57 @@ media:
   input: uploads
   output: /uploads
 content:
+  - name: clubs
+    label: Club profiles
+    type: file
+    path: data/clubs.json
+    format: json
+    fields:
+      - name: items
+        label: Clubs
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "ID (short, no spaces)", type: string }
+          - { name: name, label: "Club name", type: string }
+          - { name: district, label: "District", type: string }
+          - { name: town, label: "Town / area", type: string }
+          - { name: established, label: "Year established", type: string }
+          - { name: about, label: "About the club", type: text }
+          - { name: logo, label: "Club logo", type: image }
+          - { name: cover, label: "Cover photo", type: image }
+          - { name: disciplines, label: "Disciplines (comma separated)", type: string }
+          - { name: horses, label: "Number of horses", type: string }
+          - { name: riders, label: "Active riders / students", type: string }
+          - { name: coaches, label: "Coaches / instructors", type: string }
+          - { name: stables, label: "Stables (number of boxes)", type: string }
+          - { name: jumping_arena, label: "Jumping arena (size, surface)", type: string }
+          - { name: dressage_arena, label: "Dressage arena (size, surface)", type: string }
+          - { name: covered_arena, label: "Covered arena", type: string }
+          - { name: paddocks, label: "Lunging ring / paddocks", type: string }
+          - { name: cross_country, label: "Cross-country / outdoor", type: string }
+          - { name: facilities, label: "Other facilities", type: text }
+          - { name: programmes, label: "Programmes offered", type: text }
+          - { name: events_hosted, label: "Events hosted", type: text }
+          - { name: efi_registered, label: "EFI-registered club (Yes/No)", type: string }
+          - { name: member_since, label: "TNHRA member since", type: string }
+          - { name: website, label: "Website link", type: string }
+          - { name: instagram, label: "Instagram link", type: string }
+          - { name: email, label: "Club public email", type: string }
+          - { name: last_updated, label: "Last updated", type: date }
+          - name: gallery
+            label: Photos
+            type: image
+            list: true
+          - name: updates
+            label: Updates
+            type: object
+            list: true
+            fields:
+              - { name: date, label: Date, type: date }
+              - { name: title, label: Title, type: string }
+              - { name: details, label: Details, type: text }
+              - { name: photo, label: Photo, type: image }
   - name: announcements
     label: Announcements (results / winners)
     type: file
