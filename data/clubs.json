@@ -3,33 +3,163 @@
   {
    "id": "chennai-equitation-centre",
    "name": "Chennai Equitation Centre",
-   "district": "Kanchipuram",
-   "town": "",
-   "established": "",
-   "about": "",
-   "logo": "",
-   "cover": "",
-   "disciplines": "",
-   "horses": "",
-   "riders": "",
-   "coaches": "",
-   "stables": "",
-   "jumping_arena": "",
-   "dressage_arena": "",
-   "covered_arena": "",
-   "paddocks": "",
-   "cross_country": "",
-   "facilities": "",
-   "programmes": "",
-   "events_hosted": "",
-   "efi_registered": "",
-   "member_since": "",
-   "website": "",
-   "instagram": "",
-   "email": "",
-   "last_updated": "",
-   "gallery": [],
-   "updates": []
+   "district": "Chennai",
+   "town": "Sholinganallur (OMR)",
+   "established": "1998",
+   "about": "Chennai Equitation Centre (CEC) is one of India's premier horse-riding clubs, on a lush green seven-acre campus at Sholinganallur on Chennai's OMR IT corridor. It began in 1998 as the Chennai Equestrian Academy and was set up as a trust by Mr. Kishore Futnani — a veteran rider and polo player — in January 2010. CEC focuses on Dressage, Show Jumping and Polo, and its riders have won more than 100 National medals, ranking among the top dressage riders in the country. At the Junior National Equestrian Championship 2024 (New Delhi) CEC riders won a record 18 medals, including Team Gold in Dressage in all four age groups. The centre's aim is to develop riders who will represent India at the Asian Games and beyond.",
+   "logo": "https://static.wixstatic.com/media/fe590c_5ef99e0b603449eb8619d9bdd893ab74~mv2.jpg",
+   "cover": "cec-covered-arena-group.jpg",
+   "disciplines": "Dressage, Show Jumping, Polo, Recreational riding, Pony riding",
+   "horses": "About 60 (52 horses, 8 ponies)",
+   "riders": "42 TNHRA-registered riders (2025)",
+   "coaches": "5 (plus Head of Centre)",
+   "stables": "Capacity for 60 horses and ponies",
+   "jumping_arena": "65 m × 45 m, sand (competition standard)",
+   "dressage_arena": "Outdoor dressage arena, plus the covered 20 m × 60 m arena",
+   "covered_arena": "Yes — covered all-weather dressage arena, 20 m × 60 m",
+   "paddocks": "2 lunging pens; 1 paddock",
+   "cross_country": "No",
+   "facilities": "Total area about 7 acres. In-house vet (Dr. Balaji S) and vet treatment area; in-house farriers (Gulam Rabbani, Rao and a farrier from Pune) plus visiting farriers (Sandeep Gelat, Gulab Singh); 2 wash bays; 2 feed stores and 2 hay stores; 2 tack rooms; 4 toilets and 2 showers; guest house / accommodation; air-conditioned training centre building; large parking for 15–20 cars with loading ramp; competitor changing rooms and spectator viewing gallery. Can host about 50 horses at a show.",
+   "programmes": "Basic horse and pony riding (ages 6–66); competition riding for local, national and international shows (Dressage, Show Jumping, Polo); horse livery for privately owned horses; summer camps; corporate meetings, school camps and birthday events; HQ Leadership — horse-assisted corporate leadership workshops led by Isabelle Hasleder at CEC and in Chennai, Hyderabad, Bangalore, Delhi and Mumbai (leadershiphorses.com); horse-riding certification courses (horseridingcertification.com); school riding sessions (International Village School).",
+   "events_hosted": "CEC Equestrian Championship; TN State Equestrian Competition (March 2026); CEC Horse Show (1–2 August 2026); EFI National Qualifiers (October, November 2026); Dream Alliance Season 6 (November 2026).",
+   "efi_registered": "Yes — EFI member club",
+   "member_since": "Founding member (since TNHRA began in 2017)",
+   "website": "https://www.chennaihorseriding.com",
+   "instagram": "https://www.instagram.com/chennai_equitation_centre/",
+   "email": "chennaiequitation@gmail.com",
+   "last_updated": "2026-12-11",
+   "gallery": [
+    "cec-covered-arena-group.jpg",
+    "cec-team-photo.jpg",
+    "cec-miraya-knockout-dressage.jpg",
+    "cec-show-jumping.jpg",
+    "cec-coach-isabelle.jpg",
+    "cec-horse-connection.jpg",
+    "cec-riders-and-horses.jpg",
+    "cec-horses-turnout.jpg",
+    "cec-horses-free.jpg",
+    "cec-arena-morning.jpg",
+    "cec-riders-paddock.jpg",
+    "cec-leadership-horses.jpg",
+    "cec-corporate-workshop.jpg",
+    "cec-workshop-arena.jpg",
+    "cec-covered-arena-guests.jpg",
+    "cec-group-workshop.jpg",
+    "https://static.wixstatic.com/media/fe590c_c633c245776d4f3aac06287342ce3333~mv2.jpg",
+    "https://static.wixstatic.com/media/fe590c_e389f64606264657b2709f8c2a924d7c~mv2.jpg",
+    "https://static.wixstatic.com/media/fe590c_03c9e8fde0e84f37a9f6ce6b8885ff19~mv2.jpg",
+    "https://static.wixstatic.com/media/fe590c_6c541778cf9a47f09bf334c52d341f3f~mv2.jpg",
+    "https://static.wixstatic.com/media/fe590c_dfa79ff9159d486cb3ca43c888f29310~mv2.jpg",
+    "https://static.wixstatic.com/media/fe590c_664d2ed92d49431ab20a39bc23ac43a6~mv2.jpg",
+    "https://static.wixstatic.com/media/fe590c_aa319346df7f478494a49328be5a4b66~mv2.jpg",
+    "https://static.wixstatic.com/media/fe590c_4f9ab49a79b64ae28bf9417487473de3~mv2.jpg"
+   ],
+   "updates": [],
+   "owner": "Mr. Kishore Futnani — Founder & Managing Trustee",
+   "head": "Mr. Dhruv Futnani — Head of Centre",
+   "team": "Isabelle Hasleder — Head Coach (Dressage, international rider)\nVikas Pandey — Riding Instructor\nMugunth Vivek — Riding Instructor\nShanmugam — Riding Instructor\nVinoth T.C. — Riding Instructor",
+   "facebook": "https://www.facebook.com/chennai.equitation/",
+   "achievements": "Junior Nationals 2024 (New Delhi): record 18 medals — 13 Gold, 4 Silver, 1 Bronze; Team Gold in Dressage in all four age groups\nSurge Stable dressage championship, Bangalore (2026): championship trophies in Novice, Elementary and Prix St. Georges\nJunior Nationals 2025 (Bangalore): 18 medals — 5 Gold, 8 Silver, 5 Bronze; team medals in all four age groups\nFEI World Dressage Challenge: Youth Gold, India (2022, 2024, 2025); Prix St. Georges Gold, India (2022)\nFEI World Dressage Challenge 2023: 1st place in 4 of 5 All-India categories (Youth, Senior I, Prix St. Georges, Intermediate I)\nEmbassy International Riding School show, Bangalore (Oct 2023): club best of 22 medals in one show — every CEC horse won a medal\nSenior National Dressage Championships 2024: multiple Gold medals (Preliminary, Elementary, Medium)\nJunior Nationals 2023 (Bangalore): 14 medals; Junior Nationals 2022 (Bhopal): largest medal haul of any club in India\nGreater Chennai Police Equestrian Championship 2024: Best Team, Best Youth Rider, Best Senior Rider\nPrix St. Georges 2026: 2nd place in India\nMore than 100 National medals in recent years",
+   "press": [
+    {
+     "date": "2025-10-03",
+     "title": "Saddled up for success",
+     "source": "The New Indian Express",
+     "url": "https://www.magzter.com/stories/newspaper/The-New-Indian-Express/SADDLED-UP-FOR-SUCCESS"
+    },
+    {
+     "date": "2025-01-22",
+     "title": "Tamil Nadu Equestrian Student Champions honoured (Actor Arun Vijay chief guest)",
+     "source": "NxtPix",
+     "url": "https://www.nxtpix.com/tamil-nadu-equestrian-student-champions-honored-for-exceptional-achievements/"
+    },
+    {
+     "date": "2025-01-05",
+     "title": "Chennai's Shubh wins 2 golds at Jr Equestrian Nationals",
+     "source": "DT Next",
+     "url": "https://www.dtnext.in/amp/story/chennais-shubh-wins-2-golds-at-jr-equestrian-nationals"
+    },
+    {
+     "date": "2025-01-05",
+     "title": "Miraya shines with double medals at Jr Nationals",
+     "source": "DT Next",
+     "url": "https://www.dtnext.in/news/sports/miraya-shines-with-double-medals-at-jr-nationals"
+    },
+    {
+     "date": "2024-04-17",
+     "title": "Chennai Equitation Centre team felicitated for remarkable campaign (Actor Karthi)",
+     "source": "DT Next",
+     "url": "https://www.dtnext.in/news/sports/chennai-equitation-centre-team-felicitated-for-remarkable-campaign-780597"
+    },
+    {
+     "date": "2024-04-17",
+     "title": "Actor Karthi honours CEC's Competition Team",
+     "source": "Adyar Times",
+     "url": "https://adyartimes.in/?p=6247"
+    },
+    {
+     "date": "",
+     "title": "Galloping to victory: Chennai witnesses a rise in horseback riding",
+     "source": "DT Next",
+     "url": "https://www.dtnext.in/news/chennai/galloping-to-victory-chennai-witness-a-rise-in-horseback-riding-763713"
+    },
+    {
+     "date": "",
+     "title": "These Chennai horse riders are making a mark in equestrian sports",
+     "source": "The Hindu",
+     "url": "https://inkl.com/news/these-chennai-horse-riders-are-making-a-mark-in-equestrian-sports"
+    },
+    {
+     "date": "",
+     "title": "Chennai Equitation Centre wins big at the Junior National Equestrian Championship",
+     "source": "The Hindu",
+     "url": "https://www.inkl.com/news/chennai-equitation-centre-wins-big-at-the-junior-national-equestrian-championship"
+    },
+    {
+     "date": "2022-12-27",
+     "title": "CEC riders make merry (JNEC 2022, Bhopal)",
+     "source": "News Today",
+     "url": "https://newstodaynet.com/2022/12/27/cec-riders-make-merry/"
+    },
+    {
+     "date": "2022-11-17",
+     "title": "Chennai Equitation Centre wins big at the FEI World Dressage Challenge 2022",
+     "source": "Adyar Times",
+     "url": "https://adyartimes.in/chennai-equitation-centre-wins-big-at-the-fei-world-dressage-challenge-2022"
+    },
+    {
+     "date": "",
+     "title": "Championship brings together horse riders from south India",
+     "source": "DT Next",
+     "url": "https://www.dtnext.in/news/chennai/championship-brings-together-horse-riders-from-south-india"
+    }
+   ],
+   "videos": [
+    {
+     "title": "Chennai's horse riding champions – Team CEC",
+     "url": "https://www.youtube.com/watch?v=ywiZTmIE1-I"
+    },
+    {
+     "title": "சென்னையில் குதிரை பயிற்சிக்காக இவ்வளவு வசதிகளா? | Chennai Equitation Centre",
+     "url": "https://www.youtube.com/watch?v=D1bK2n5gMoc"
+    },
+    {
+     "title": "Horse Series #6 – Chennai Equitation Centre (Part 1)",
+     "url": "https://youtu.be/4RqpSB89ey0"
+    },
+    {
+     "title": "Horse Series #6 – Chennai Equitation Centre (Part 2)",
+     "url": "https://www.youtube.com/watch?v=jg1pvE_dLZ0"
+    },
+    {
+     "title": "CEC on Instagram (@chennai_equitation_centre) – shows, riders and horses",
+     "url": "https://www.instagram.com/chennai_equitation_centre/"
+    },
+    {
+     "title": "HQ Leadership – Isabelle Hasleder on Instagram (@isabelle_leadership)",
+     "url": "https://www.instagram.com/isabelle_leadership/"
+    }
+   ]
   },
   {
    "id": "chennai-riding-school",
@@ -180,10 +310,19 @@
    "efi_registered": "Yes — EFI Centre of Excellence (Feb 2024)",
    "member_since": "",
    "website": "https://rers.auroville.org",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/redearthriding/",
    "email": "redearthridingschool@gmail.com",
    "last_updated": "2026-12-04",
-   "gallery": [],
+   "gallery": [
+    "redearth-ahs2026-advanced-dressage.jpg",
+    "redearth-ahs2026-medium-dressage.jpg",
+    "redearth-ponies.jpg",
+    "redearth-jacqueline-kapur.jpg",
+    "redearth-happy-horses.jpg",
+    "redearth-afternoon-ride.jpg",
+    "redearth-lesson.jpg",
+    "redearth-after-competition.jpg"
+   ],
    "updates": []
   },
   {
