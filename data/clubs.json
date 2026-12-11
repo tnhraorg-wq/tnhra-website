@@ -8,7 +8,7 @@
    "established": "1998",
    "about": "Chennai Equitation Centre (CEC) is one of India's premier horse-riding clubs, on a lush green seven-acre campus at Sholinganallur on Chennai's OMR IT corridor. It began in 1998 as the Chennai Equestrian Academy and was set up as a trust by Mr. Kishore Futnani — a veteran rider and polo player — in January 2010. CEC focuses on Dressage, Show Jumping and Polo, and its riders have won more than 100 National medals, ranking among the top dressage riders in the country. At the Junior National Equestrian Championship 2024 (New Delhi) CEC riders won a record 18 medals, including Team Gold in Dressage in all four age groups. The centre's aim is to develop riders who will represent India at the Asian Games and beyond.",
    "logo": "https://static.wixstatic.com/media/fe590c_5ef99e0b603449eb8619d9bdd893ab74~mv2.jpg",
-   "cover": "cec-covered-arena-group.jpg",
+   "cover": "cec-cover-team.jpg",
    "disciplines": "Dressage, Show Jumping, Polo, Recreational riding, Pony riding",
    "horses": "About 60 (52 horses, 8 ponies)",
    "riders": "42 TNHRA-registered riders (2025)",
@@ -29,6 +29,7 @@
    "email": "chennaiequitation@gmail.com",
    "last_updated": "2026-12-11",
    "gallery": [
+    "cec-cover-team.jpg",
     "cec-covered-arena-group.jpg",
     "cec-miraya-knockout-dressage.jpg",
     "cec-show-jumping.jpg",
