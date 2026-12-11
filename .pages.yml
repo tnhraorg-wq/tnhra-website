@@ -39,6 +39,27 @@ content:
           - { name: website, label: "Website link", type: string }
           - { name: instagram, label: "Instagram link", type: string }
           - { name: email, label: "Club public email", type: string }
+          - { name: facebook, label: "Facebook link", type: string }
+          - { name: owner, label: "Owner", type: string }
+          - { name: head, label: "Head of centre", type: string }
+          - { name: team, label: "Coaches & instructors (one per line)", type: text }
+          - { name: achievements, label: "Achievements (one per line)", type: text }
+          - name: press
+            label: In the news
+            type: object
+            list: true
+            fields:
+              - { name: date, label: Date, type: date }
+              - { name: title, label: Headline, type: string }
+              - { name: source, label: Publication, type: string }
+              - { name: url, label: Link, type: string }
+          - name: videos
+            label: Videos
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: url, label: YouTube link, type: string }
           - { name: last_updated, label: "Last updated", type: date }
           - name: gallery
             label: Photos
