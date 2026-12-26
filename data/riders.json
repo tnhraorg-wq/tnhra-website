@@ -923,6 +923,16 @@
    "category": "",
    "discipline": "Dressage",
    "efi": ""
+  },
+  {
+   "id": "card-clifford-carter",
+   "name": "Clifford Carter",
+   "club": "",
+   "district": "",
+   "tnhra": "",
+   "category": "",
+   "discipline": "Show Jumping",
+   "efi": "P101946"
   }
  ]
 }
